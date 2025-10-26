@@ -1,0 +1,15 @@
+{application, 'test_otp', [
+    {description, "An LFE application"},
+    {vsn, git},
+    {registered, []},
+    {mod, {'test_otp-app', []}},
+    {applications, [
+        kernel,
+        stdlib
+    ]},
+    {env,[]},
+    {modules, []},
+
+    {licenses, ["Apache 2.0"]},
+    {links, []}
+ ]}.
